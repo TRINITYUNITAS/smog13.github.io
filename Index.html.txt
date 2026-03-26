@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harq | Web3 Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #ffffff;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: #111;
+      border-bottom: 1px solid #222;
+    }
+    header h1 {
+      color: #00ffcc;
+    }
+    nav a {
+      color: #ccc;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: #00ffcc;
+    }
+    section {
+      padding: 60px 50px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .hero h2 {
+      font-size: 40px;
+      color: #00ffcc;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #aaa;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #00ffcc;
+      color: #000;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #222;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #777;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Harq</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Web3 Community Strategist & Growth Specialist</h2>
+  <p>I help crypto projects grow, engage communities, and go viral across X and Telegram.</p>
+  <a href="#contact" class="btn">Work With Me</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I’m Harq, a Web3 enthusiast focused on building strong crypto communities and driving engagement.
+    I specialize in token promotion, raid coordination, and social growth strategies that turn attention into loyal users.
+  </p>
+</section>
+
+<section id="work">
+  <h2>Featured Work</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>FAPCOIN Community Growth</h3>
+      <p>Boosted engagement and coordinated raids to increase visibility on X and Telegram.</p>
+    </div>
+    <div class="card">
+      <h3>Token Shilling Campaigns</h3>
+      <p>Created high-converting posts and helped projects gain traction through strategic hype building.</p>
+    </div>
+    <div class="card">
+      <h3>Telegram Automation</h3>
+      <p>Set up bots for welcome messages, captcha verification, and anti-spam systems.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">Community Management</div>
+    <div class="card">Crypto Marketing</div>
+    <div class="card">Social Media Growth</div>
+    <div class="card">Copywriting</div>
+    <div class="card">Telegram Bot Setup</div>
+    <div class="card">Trend Analysis</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Let’s build and grow your project 🚀</p>
+  <p><strong>X:</strong> @smog13_</p>
+  <p><strong>Telegram:</strong> @SmogSwaggs</p>
+  <p><strong>Email:</strong> Abdulhaqab6@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Harq. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
